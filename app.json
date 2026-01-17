@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Uniesienie Wine Bar",
+    "slug": "uniesienie-wine-bar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A2E23"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.uniesienie.winebar",
+      "backgroundColor": "#0A2E23"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A2E23"
+      },
+      "package": "com.uniesienie.winebar",
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "navigationBar": {
+        "backgroundColor": "#0A2E23"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "uniesienie-wine-bar"
+      }
+    }
+  }
+}
